@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters
-from handlers.mecanico import comando_start, processar_mensagem
+from mecanico import comando_start, processar_mensagem
 
 TOKEN = os.getenv("TELEGRAM_TOKEN")
 
